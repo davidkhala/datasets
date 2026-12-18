@@ -1,0 +1,3 @@
+# 由 ../download.sh 下载的月度文件，例如 green_tripdata_2024-01.parquet
+green_tripdata_????-??.parquet
+
